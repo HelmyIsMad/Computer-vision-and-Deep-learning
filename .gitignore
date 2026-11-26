@@ -1,0 +1,9 @@
+# Secrets / credentials
+kaggle.json
+.env
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
