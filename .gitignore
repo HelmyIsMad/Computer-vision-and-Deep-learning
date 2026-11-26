@@ -7,3 +7,20 @@ kaggle.json
 __pycache__/
 *.pyc
 .DS_Store
+
+# Food-101 data and generated outputs
+raw_zip/
+raw_data/
+food101_preprocessed/
+food101_augmented/
+food-101/
+.food101-download-*/
+.food101-extract-*/
+*.zip
+*.jpg
+*.jpeg
+*.png
+kaggle*.json
+.env.*
+.venv/
+.pytest_cache/
