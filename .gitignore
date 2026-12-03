@@ -2,6 +2,13 @@
 kaggle.json
 .env
 
+# Dataset files
+archive.zip
+temp/food-101.zip
+
+# Temp and preprocessed data
+temp/
+
 # Jupyter / Python
 .ipynb_checkpoints/
 __pycache__/
