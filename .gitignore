@@ -1,16 +1,4 @@
-# Secrets / credentials
-kaggle.json
-.env
-
-# Dataset files
-archive.zip
-temp/food-101.zip
-
-# Temp and preprocessed data
+kolab/
 temp/
+archive.zip
 
-# Jupyter / Python
-.ipynb_checkpoints/
-__pycache__/
-*.pyc
-.DS_Store
