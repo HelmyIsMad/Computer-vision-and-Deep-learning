@@ -2,3 +2,13 @@ kolab/
 temp/
 archive.zip
 
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Trained weights are large and should be supplied locally.
+inference_app/models/*.pt
+inference_app/models/*.pth
+!inference_app/models/.gitkeep
+
